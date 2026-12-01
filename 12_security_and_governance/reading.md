@@ -1,6 +1,6 @@
 ## Reading
 
-1. A Governed Agentic AI Framework for Emergency Care
+1. [A Governed Agentic AI Framework for Emergency Care](https://github.com/UVADS/ds5110/blob/main/12_security_and_governance/content_security/final_report_word_EmergencyHealth.pdf)
 
 
 
