@@ -16,4 +16,14 @@ Each entry should:
 - Use full sentences to show good writing and clear thought process
 - Be limited to one or two paragraphs (it should be fairly brief)
 
+Near the top of the journal, track how many hours were spent on each module. Exclude the live session time. You might include a table like this:
+
+**HOURS SPENT PER MODULE:**  
+| MODULE | HRS_SPENT |
+|--------|-----------|
+| 1      |           |
+| 2      |           |
+| etc.   |           |
+
+
 File format: Use a Word doc or similar. Recycle the same file throughout the course.
